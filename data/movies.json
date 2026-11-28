@@ -1,0 +1,21 @@
+{
+    "movies": [
+        {
+            "id": "tt27503384",
+            "title": "Perfect Days",
+            "year": 2023,
+            "runtime": 124,
+            "poster": "https://example.com/poster.jpg",
+            "plot": {
+                "es": "Sinopsis en español.",
+                "en": "Synopsis in English.",
+                "ja": "日本語のあらすじ。"
+            },
+            "featured": true,
+            "categories": [
+                "drama",
+                "japan"
+            ]
+        }
+    ]
+}
